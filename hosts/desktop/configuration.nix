@@ -670,6 +670,7 @@
     kdePackages.kasts
     kdePackages.krdp
     kdePackages.krfb
+    kdePackages.krohnkite
     kdePackages.kwalletmanager
     kdePackages.plasma-browser-integration
     kdePackages.qtmultimedia
