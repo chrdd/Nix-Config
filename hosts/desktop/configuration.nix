@@ -612,7 +612,7 @@
     #zabbix.agent
     #zabbix.web
     #zabbixctl
-    rustdesk
+    # rustdesk
     alacritty
     alejandra
     alsa-utils
