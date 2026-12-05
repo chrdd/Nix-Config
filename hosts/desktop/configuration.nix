@@ -628,7 +628,7 @@
     clinfo
     cmake
     deskreen
-    discord
+    pkgs-stable.discord
     dos2unix
     dysk
     easyeffects
