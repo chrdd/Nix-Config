@@ -1,6 +1,7 @@
 {...}: {
   # https://github.com/gmodena/nix-flatpak
   services.flatpak.enable = true;
+  services.flatpak.update.onActivation = true;
   services.flatpak.packages = [
     # {
     #   appId = "tv.plex.PlexDesktop";
