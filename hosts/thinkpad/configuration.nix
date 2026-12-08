@@ -214,6 +214,7 @@
     inputs.helium.packages.${system}.default
     inputs.zen-browser.packages."${system}".default
     kdePackages.plasma-browser-integration
+    kdePackages.kdenlive
     localsend
     lsd
     moonlight-qt
@@ -254,6 +255,7 @@
     zapzap
     zed-editor
     zip
+    zoom-us
     zoxide
   ];
 
