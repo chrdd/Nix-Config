@@ -215,6 +215,8 @@
     inputs.zen-browser.packages."${system}".default
     kdePackages.plasma-browser-integration
     kdePackages.kdenlive
+    kdePackages.krdc
+    kdePackages.krdp
     localsend
     lsd
     moonlight-qt
