@@ -34,7 +34,7 @@
       pkgs-stable.bitwarden-desktop
       pkgs-stable.freecad
       rivalcfg
-      rustdesk
+      # rustdesk
       teams-for-linux
       winboat
       zip
