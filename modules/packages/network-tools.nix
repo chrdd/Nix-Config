@@ -11,6 +11,7 @@
       tautulli
       tor
       tor-browser
+      wireshark
     ];
   };
 }

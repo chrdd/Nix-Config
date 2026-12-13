@@ -7,7 +7,7 @@
   }: {
     environment.systemPackages = with pkgs; [
       element-desktop
-      pkgs-stable.discord
+      # pkgs-stable.discord
       protonmail-desktop
       signal-desktop
       tutanota-desktop
