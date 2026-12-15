@@ -5,8 +5,10 @@
     imports = with config.flake.modules.nixos; [
       # session and hardware basics
       audio
+      audio-clean
       avahi-user-services
       bluetooth
+      # bluetooth-hq-audio
       desktop-user
       fonts
       kernel-latest

@@ -46,4 +46,25 @@
       ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="0cf3", ATTR{power/control}="on"
     '';
   };
+
+  # Best-quality A2DP only: no low-latency codecs, LDAC at its highest bitrate.
+  # LDAC "hq" needs a solid link; if it stutters, drop to "auto".
+  flake.modules.nixos.bluetooth-hq-audio = {
+    services.pipewire.wireplumber.extraConfig."51-bluez-hq-audio" = {
+      "monitor.bluez.properties" = {
+        "bluez5.enable-sbc-xq" = true;
+        "bluez5.codecs" = ["ldac" "aptx_hd" "aptx" "aac" "sbc_xq" "sbc"];
+        "bluez5.a2dp.ldac.quality" = "hq";
+      };
+    };
+  };
+
+  # Stay on the A2DP (stereo, full bandwidth) profile when an app opens the
+  # microphone, instead of dropping to the mono, phone-quality headset profile.
+  # Headset mics then need a manual profile switch.
+  flake.modules.nixos.bluetooth-no-headset-switch = {
+    services.pipewire.wireplumber.extraConfig."51-bluez-no-headset-switch" = {
+      "wireplumber.settings"."bluetooth.autoswitch-to-headset-profile" = false;
+    };
+  };
 }

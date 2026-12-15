@@ -16,6 +16,7 @@ in {
 
       # profiles
       base
+      cli-tools
       desktop
       home-manager
       laptop
