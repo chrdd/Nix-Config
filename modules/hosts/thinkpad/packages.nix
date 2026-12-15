@@ -25,6 +25,7 @@
       ansible
       bc
       brightnessctl
+      crossmacro
       feishin
       kdePackages.kdenlive
       kdePackages.krdc
