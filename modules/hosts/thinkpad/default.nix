@@ -25,6 +25,8 @@ in {
       # hardware
       auto-cpufreq
       binfmt-aarch64
+      fingerprint
+      # fingerprint-goodix-550a # add the driver matching `lsusb`, see hardware/fingerprint.nix
       fwupd
       intel-cpu
       intel-gpu
