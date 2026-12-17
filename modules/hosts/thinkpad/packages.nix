@@ -1,4 +1,4 @@
-{
+  {
   flake.modules.nixos.thinkpad = {
     pkgs,
     pkgs-stable,
