@@ -147,11 +147,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797468396,
-        "narHash": "sha256-SVeN4Kq9ICAIQquDmd54h1CV6Z+w4aR2EeZxAt/4QWM=",
+        "lastModified": 1797591510,
+        "narHash": "sha256-uKxmK7fBKnUuvw+UrYZbiOF77vuZJ4/L/dl1Nwyz2m8=",
         "owner": "AlvaroParker",
         "repo": "helium-nix",
-        "rev": "88db40b1ebe4b5c9d6f9b74fbf192d9b9f672364",
+        "rev": "f380803cb66b2782fe263a639b4a91336142a1f5",
         "type": "github"
       },
       "original": {
@@ -167,11 +167,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1797701612,
+        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
         "type": "github"
       },
       "original": {
@@ -510,11 +510,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1797556629,
-        "narHash": "sha256-orxftB6R2Y8RGMtcNyvl6rDz81o6MlTXODvMnaL+CqM=",
+        "lastModified": 1797731597,
+        "narHash": "sha256-Y8I+0CK30+qMQf6cTrmoZf6ibBicKwTOfHiwmMUbx1k=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "39d32b6d85a017ded83395cf74b350c4589cdf1b",
+        "rev": "7f20ff3dfab3ff8ef4099cb401e565aba728c790",
         "type": "github"
       },
       "original": {
