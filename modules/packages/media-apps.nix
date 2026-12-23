@@ -8,6 +8,7 @@
       plex-desktop
       plexamp
       qbittorrent-enhanced
+      strawberry
       vlc
     ];
   };
