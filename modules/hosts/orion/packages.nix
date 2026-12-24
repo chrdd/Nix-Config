@@ -43,7 +43,7 @@
       heroic
       kdePackages.krdp
       kitty
-      pkgs-stable.moonlight-qt
+      moonlight-qt
       rivalcfg
       tumbler
       winboat
