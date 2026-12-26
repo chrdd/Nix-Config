@@ -11,6 +11,7 @@
     services.gvfs.enable = true; # Mount, trash, and other functionalities
     services.tumbler.enable = true; # Thumbnail support for images
     services.colord.enable = true;
+    musicbrainz-docker.enable = true;
 
     # Enable touchpad support (enabled default in most desktopManager).
     services.libinput.enable = true;

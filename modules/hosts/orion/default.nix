@@ -21,6 +21,7 @@ in {
       desktop
       home-manager
       shell
+      musicbrainz
 
       # hardware
       amd-cpu
