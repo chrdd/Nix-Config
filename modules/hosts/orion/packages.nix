@@ -38,6 +38,7 @@
       anydesk
       bc
       bitwarden-desktop
+      davinci-resolve
       feishin
       freecad
       heroic

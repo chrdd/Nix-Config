@@ -3,7 +3,7 @@
   flake.modules.nixos.network-tools = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [
       cifs-utils
-      deluged
+      # deluged
       filezilla
       samba
       speedtest-cli
