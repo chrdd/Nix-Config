@@ -14,12 +14,12 @@
       openssl
 
       # Required for graphical interfaces (X11 / Wayland / GL)
-      xorg.libX11
-      xorg.libXrandr
-      xorg.libXext
-      xorg.libXcursor
-      xorg.libXi
-      xorg.libXfixes
+      libX11
+      libXrandr
+      libXext
+      libXcursor
+      libXi
+      libXfixes
       libGL
       vulkan-loader
       wayland

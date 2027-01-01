@@ -8,7 +8,7 @@
     };
   };
 
-  flake.modules.nixos.acer = {
+  flake.modules.nixos.acer = {pkgs, ...}: {
     imports = with config.flake.modules.nixos; [
       ./_hardware-configuration.nix
 
@@ -47,5 +47,12 @@
     system.stateVersion = "25.05";
 
     nix.settings.require-sigs = false;
+
+    environment.systemPackages = with pkgs; [
+      anydesk
+      bitwarden-desktop
+      freecad
+      heroic
+    ];
   };
 }
