@@ -5,6 +5,8 @@
       anki
       obsidian
       ticktick
+      todoist
+      todoist-electron
     ];
   };
 }
