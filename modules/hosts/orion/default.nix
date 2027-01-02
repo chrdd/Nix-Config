@@ -47,6 +47,7 @@ in {
       cast
       firewall-port-8000
       nfs
+      wol-target
 
       # services and apps
       fonts-extra
@@ -95,5 +96,9 @@ in {
     };
 
     services.tailscale.openFirewall = true; # UDP 41641, helps direct connections
+    wolTarget = {
+      enable = true;
+      interface = "enp5s0"; # check yours
+    };
   };
 }

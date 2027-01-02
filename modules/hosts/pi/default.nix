@@ -28,9 +28,8 @@ in {
       # networking and services
       nix-gc
       openssh-hardened
-
-      # Available but not enabled on this host:
-      #   searxng
+      tailscale-router
+      wol-sender
     ];
 
     nixpkgs.hostPlatform = "aarch64-linux";
@@ -41,6 +40,20 @@ in {
     security.sudo.wheelNeedsPassword = false;
 
     services.tailscale.openFirewall = true;
+    tailscaleRouter = {
+      enable = true;
+      advertiseRoutes = ["192.168.3.0/24"]; # replace with your LAN
+      exitNode = true;
+    };
+
+    wolSender = {
+      enable = true;
+      broadcast = "192.168.3.255";
+      targets = {
+        orion = "a8:a1:59:5d:fb:8e";
+        truenas = "10:e7:c6:1e:05:2d"; # server's MAC
+      };
+    };
 
     environment.systemPackages = with pkgs; [
       git
